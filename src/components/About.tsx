@@ -6,7 +6,7 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          Hi, I&apos;m Abhay Bani, a backend-focused software engineer from
+          Hi, I&apos;m Abhay Bani, a backend-focused full-stack developer from
           Uttarakhand, India, building secure APIs, real-time systems, and
           full-stack web applications. I like working on the parts of a product
           that users never see but always depend on, with a focus on software
