@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="UttarakhandMatches project preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a0b22"/>
+      <stop offset="1" stop-color="#4a1d3f"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f472b6" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#f472b6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="mountain" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5b2a56"/>
+      <stop offset="1" stop-color="#2a1029"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#f472b6" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#f472b6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="420" fill="url(#sky)"/>
+  <circle cx="960" cy="170" r="220" fill="url(#glow)"/>
+  <circle cx="960" cy="170" r="64" fill="#f9a8d4" opacity=".8"/>
+
+  <path d="M0 620L170 470l120 90 150-190 160 210 150-140 130 130 150-170 170 210v65H0z" fill="#3a1737" opacity=".9"/>
+  <path d="M0 675l190-170 150 110 160-150 190 190 170-120 170 140 170-90v95H0z" fill="url(#mountain)"/>
+  <path d="M0 675l250-120 180 70 200-90 220 100 170-60 180 80v95H0z" fill="#1f0a1f" opacity=".85"/>
+
+  <text x="80" y="160" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="9" fill="#f9a8d4">CLIENT PROJECT</text>
+  <text x="80" y="252" font-family="Arial, Helvetica, sans-serif" font-size="74" font-weight="bold" fill="#ffffff">Uttarakhand</text>
+  <text x="80" y="336" font-family="Arial, Helvetica, sans-serif" font-size="74" font-weight="bold" fill="#f9a8d4">Matches</text>
+  <text x="82" y="398" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#d9c2d5">A matrimonial platform for the Uttarakhand community.</text>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="bold">
+    <rect x="80" y="520" width="128" height="46" rx="23" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".14"/>
+    <text x="144" y="549" text-anchor="middle" fill="#f3dfef">React</text>
+    <rect x="222" y="520" width="156" height="46" rx="23" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".14"/>
+    <text x="300" y="549" text-anchor="middle" fill="#f3dfef">Supabase</text>
+    <rect x="392" y="520" width="182" height="46" rx="23" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".14"/>
+    <text x="483" y="549" text-anchor="middle" fill="#f3dfef">PostgreSQL</text>
+    <rect x="588" y="520" width="144" height="46" rx="23" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".14"/>
+    <text x="660" y="549" text-anchor="middle" fill="#f3dfef">Netlify</text>
+  </g>
+
+  <g transform="translate(930 420)">
+    <rect x="0" y="0" width="190" height="120" rx="18" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".16"/>
+    <circle cx="46" cy="46" r="20" fill="#f9a8d4" opacity=".8"/>
+    <circle cx="94" cy="46" r="20" fill="#c2a4ff" opacity=".8"/>
+    <path d="M76 68c-6 10-6 20 0 30" stroke="#ffffff" stroke-width="4" fill="none" stroke-linecap="round" opacity=".8"/>
+    <rect x="26" y="96" width="138" height="8" rx="4" fill="#ffffff" opacity=".4"/>
+  </g>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Real-Time Chat project preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a102e"/>
+      <stop offset="1" stop-color="#2a1b5e"/>
+    </linearGradient>
+    <linearGradient id="bubble" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b2a72"/>
+      <stop offset="1" stop-color="#2a1d55"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#818cf8" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" rx="28" fill="url(#bg)"/>
+  <circle cx="1060" cy="110" r="260" fill="url(#glow)"/>
+
+  <g stroke="#ffffff" stroke-opacity=".04">
+    <path d="M0 135h1200M0 270h1200M0 405h1200M0 540h1200"/>
+    <path d="M150 0v675M300 0v675M450 0v675M600 0v675M750 0v675M900 0v675M1050 0v675"/>
+  </g>
+
+  <text x="80" y="182" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="9" fill="#a5b4fc">MERN · SOCKET.IO</text>
+  <text x="80" y="274" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="bold" fill="#ffffff">Real-Time</text>
+  <text x="80" y="354" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="bold" fill="#a5b4fc">Chat</text>
+  <text x="82" y="414" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#b7bce0">Messages, presence, and profiles in real time.</text>
+
+  <g transform="translate(660 92)">
+    <rect width="456" height="500" rx="24" fill="#0e1333" stroke="#3b3f7a"/>
+    <rect width="456" height="58" rx="24" fill="#141a44"/>
+    <circle cx="34" cy="29" r="14" fill="#818cf8"/>
+    <circle cx="40" cy="24" r="14" fill="#a5b4fc" opacity=".7"/>
+    <text x="64" y="26" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#eef0ff">Aarav</text>
+    <circle cx="64" cy="40" r="4" fill="#34d399"/>
+    <text x="74" y="44" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#7ee7bd">online</text>
+
+    <g font-family="Arial, Helvetica, sans-serif" font-size="16">
+      <rect x="26" y="84" width="250" height="58" rx="16" fill="url(#bubble)"/>
+      <text x="46" y="118" fill="#e7e9ff">Hey! Is the project deployed?</text>
+
+      <rect x="164" y="164" width="266" height="58" rx="16" fill="#4f46e5"/>
+      <text x="184" y="198" fill="#ffffff">Yes — live on Netlify 🚀</text>
+
+      <rect x="26" y="244" width="220" height="58" rx="16" fill="url(#bubble)"/>
+      <text x="46" y="278" fill="#e7e9ff">Auth and images too?</text>
+
+      <rect x="204" y="324" width="226" height="58" rx="16" fill="#4f46e5"/>
+      <text x="224" y="358" fill="#ffffff">JWT + Cloudinary ✓</text>
+
+      <g transform="translate(26 410)">
+        <rect width="92" height="44" rx="22" fill="url(#bubble)"/>
+        <circle cx="26" cy="22" r="4" fill="#a5b4fc"/>
+        <circle cx="46" cy="22" r="4" fill="#a5b4fc" opacity=".7"/>
+        <circle cx="66" cy="22" r="4" fill="#a5b4fc" opacity=".4"/>
+      </g>
+    </g>
+
+    <rect x="26" y="466" width="364" height="1" fill="#3b3f7a"/>
+    <text x="30" y="492" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#6f74a8">Type a message…</text>
+    <circle cx="416" cy="484" r="18" fill="#4f46e5"/>
+    <path d="M410 484h12m-5-5l5 5-5 5" stroke="#ffffff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="bold">
+    <rect x="80" y="520" width="160" height="46" rx="23" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".14"/>
+    <text x="160" y="549" text-anchor="middle" fill="#dfe2ff">MongoDB</text>
+    <rect x="254" y="520" width="144" height="46" rx="23" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".14"/>
+    <text x="326" y="549" text-anchor="middle" fill="#dfe2ff">Express</text>
+    <rect x="412" y="520" width="128" height="46" rx="23" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".14"/>
+    <text x="476" y="549" text-anchor="middle" fill="#dfe2ff">React</text>
+    <rect x="554" y="520" width="156" height="46" rx="23" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".14"/>
+    <text x="632" y="549" text-anchor="middle" fill="#dfe2ff">Socket.io</text>
+  </g>
+</svg>
